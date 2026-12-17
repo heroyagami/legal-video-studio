@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "default": "forest-friends",
+  "tracks": {
+    "forest-friends": {
+      "title": "Daily Mix 01 + 02",
+      "sourceTrack": "1.mp3 + 2.mp3（1.2秒交叉淡化）",
+      "role": "default",
+      "useFor": ["每日法律咨询视频"],
+      "recommendedVolume": 0.45,
+      "publicPath": "bgm/daily-01-02.mp3"
+    },
+    "heartwarming": {
+      "title": "Arctic Rim - Heartwarming",
+      "sourceTrack": "04 - Arctic Rim - Heartwarming - 冰河.mp3",
+      "role": "soft",
+      "useFor": ["未成年人", "家庭纠纷", "侵权受害", "情绪较重的话题"],
+      "estimatedBpm": 103,
+      "recommendedVolume": 0.08,
+      "publicPath": "bgm/kartrider/04-heartwarming.mp3"
+    },
+    "tarkis-home": {
+      "title": "Galaxy Express - Tarki's Home",
+      "sourceTrack": "10 - Galaxy Express - Tarkis Home - 太空.mp3",
+      "role": "tech",
+      "useFor": ["AI", "互联网", "平台纠纷", "网络侵权", "科技法律"],
+      "estimatedBpm": 152,
+      "recommendedVolume": 0.08,
+      "publicPath": "bgm/kartrider/10-tarkis-home.mp3"
+    }
+  },
+  "productionRule": {
+    "sameVideoSingleTrack": true,
+    "loopToVideoDuration": true,
+    "fadeInSeconds": 0.8,
+    "fadeOutSeconds": 1.2,
+    "defaultVolume": 0.45,
+    "selection": "所有每日法律咨询默认使用 forest-friends，对应由 1.mp3 与 2.mp3 合成的通用 BGM。",
+    "repositoryAudioDirectory": "public/bgm"
+  }
+}
